@@ -11,5 +11,9 @@ export default defineConfig({
     trace: 'retain-on-failure'
   },
 
-  reporter: [['html'], ['list']]
+  reporter: [
+    ['list'],
+    ['html'],
+    ['allure-playwright']
+  ]
 });

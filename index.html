@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Demo</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f3f4f6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+      .container {
+        width: 360px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        padding: 2rem;
+      }
+      .hidden {
+        display: none;
+      }
+      .account-button {
+        width: 100%;
+        padding: 12px;
+        background: #2563eb;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 12px;
+        margin: 8px 0 12px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+      }
+      button[type="submit"] {
+        width: 100%;
+        padding: 12px;
+        background: #16a34a;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+      #loginStatus {
+        margin-top: 1rem;
+        min-height: 1.5em;
+        color: #166534;
+        font-weight: 600;
+      }
+      .error {
+        color: #b91c1c;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <button id="accountButton" class="account-button" type="button">Account</button>
+      <form id="loginForm">
+        <label for="authIdentifier">Username</label>
+        <input id="authIdentifier" name="username" type="text" placeholder="username" />
+
+        <label for="authPassword">Password</label>
+        <input id="authPassword" name="password" type="password" placeholder="password" />
+
+        <button id="authSubmit" type="submit">Login</button>
+      </form>
+      <div id="loginStatus" aria-live="polite"></div>
+    </div>
+
+    <script>
+      const accountButton = document.getElementById('accountButton');
+      const loginForm = document.getElementById('loginForm');
+      const status = document.getElementById('loginStatus');
+
+      accountButton.addEventListener('click', () => {
+        loginForm.classList.remove('hidden');
+        loginForm.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      loginForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const username = document.getElementById('authIdentifier').value;
+        const password = document.getElementById('authPassword').value;
+
+        if (username === 'storeadmin' && password === 'StrongAdminPass123!') {
+          status.textContent = 'Logged in successfully';
+          status.classList.remove('error');
+        } else {
+          status.textContent = 'Invalid username or password';
+          status.classList.add('error');
+        }
+      });
+    </script>
+  </body>
+</html>

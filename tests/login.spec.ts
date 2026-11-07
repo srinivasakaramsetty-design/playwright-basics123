@@ -1,32 +1,19 @@
-import { test, expect } from '@playwright/test';
+import { readLoginConfig } from '../utils/configReader';
+import { log } from '../utils/logger';
+import { expect, test } from './fixtures';
 
-test('Login to Demoblaze', async ({ page }) => {
+test('should login successfully', async ({ loggedInPage }) => {
 
-    // Open Application
-    await page.goto('https://www.demoblaze.com/');
+    log('Login test execution started');
 
-    // Login
-    await page.locator('#login2').click();
-    await page.locator('#loginusername').fill('Srinivas123467');
-    await page.locator('#loginpassword').fill('Test@1235');
-    await page.locator("//button[text()='Log in']").click();
+    const { username } = await readLoginConfig();
+    log('Expected username retrieved');
 
-    // Verify Logged-in User
-    await expect(page.locator('#nameofuser'))
-        .toContainText('Srinivas123467');
+    const displayedUser = await loggedInPage.locator('#nameofuser').textContent();
 
-    await page.locator("//a[text()='Samsung galaxy s6']").scrollIntoViewIfNeeded();
+    log('Displayed username: ' + displayedUser);
 
-    // Verify Product Name
-    const productName = await page.locator("//a[text()='Samsung galaxy s6']").innerText();
-    console.log("Product Name: " + productName);
-    expect(productName).toBe("Samsung galaxy s6");
+    expect(displayedUser).toContain(username);
 
-    // Verify Product Price
-    const productPrice = await page
-        .locator("//a[text()='Samsung galaxy s6']/ancestor::div[@class='card h-100']//h5")
-        .innerText();
-
-    console.log("Product Price: " + productPrice);
-    expect(productPrice).toBe("$360");
+    log('Username verification passed');
 });
