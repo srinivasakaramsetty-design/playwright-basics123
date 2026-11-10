@@ -1,8 +1,0 @@
-Booking ID: 2754
-GET Response: {
-  firstname: 'Srinivas',
-  lastname: 'QA',
-  totalprice: 500,
-  depositpaid: true,
-  bookingdates: { checkin: '2026-11-10', checkout: '2026-11-12' }
-}

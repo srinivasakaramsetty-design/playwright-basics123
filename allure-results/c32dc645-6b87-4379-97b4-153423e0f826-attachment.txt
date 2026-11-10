@@ -1,8 +1,0 @@
-GET /booking/1 response body: {
-  firstname: 'Mary',
-  lastname: 'Ericsson',
-  totalprice: 401,
-  depositpaid: false,
-  bookingdates: { checkin: '2018-11-29', checkout: '2022-10-31' },
-  additionalneeds: 'Breakfast'
-}

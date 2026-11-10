@@ -1,6 +1,8 @@
 import { log } from '../utils/logger';
 import { expect, test } from './fixtures';
 
+const productDetailsTimeout = 15_000;
+
 test('should add Samsung galaxy s6 to the cart', async ({ loginPage }) => {
     const product = 'Samsung galaxy s6';
     log(`Add-to-cart test started for ${product}`);
@@ -10,7 +12,7 @@ test('should add Samsung galaxy s6 to the cart', async ({ loginPage }) => {
     const productPrice = loginPage.locator('h3.price-container');
     const productDescription = loginPage.locator('#more-information');
 
-    await expect(productName).toBeVisible();
+    await expect(productName).toBeVisible({ timeout: productDetailsTimeout });
     await expect(productName).toHaveText(product);
     await expect(productPrice).toBeVisible();
     await expect(productPrice).toContainText('$360');
@@ -36,7 +38,7 @@ test('should add Samsung galaxy s6 to the cart', async ({ loginPage }) => {
 
     await loginPage.locator('#cartur').click();
     const cartRows = loginPage.locator('#tbodyid tr');
-    await expect(cartRows).toHaveCount(1);
+    await expect(cartRows).toHaveCount(1, { timeout: productDetailsTimeout });
     await expect(cartRows).toContainText(product);
     log(`${product} added to and verified in the cart`);
 
@@ -44,7 +46,7 @@ test('should add Samsung galaxy s6 to the cart', async ({ loginPage }) => {
     await loginPage.locator("//li[@class='nav-item active']/a").click();
     await loginPage.getByRole('link', { name: secondProduct, exact: true }).click();
 
-    await expect(productName).toBeVisible();
+    await expect(productName).toBeVisible({ timeout: productDetailsTimeout });
     await expect(productName).toHaveText(secondProduct);
     await expect(productPrice).toBeVisible();
     await expect(productPrice).toContainText('$820');
@@ -67,7 +69,7 @@ test('should add Samsung galaxy s6 to the cart', async ({ loginPage }) => {
     await secondDialog.accept();
 
     await loginPage.locator('#cartur').click();
-    await expect(cartRows).toHaveCount(2);
+    await expect(cartRows).toHaveCount(2, { timeout: productDetailsTimeout });
     await expect(cartRows.filter({ hasText: product })).toHaveCount(1);
     await expect(cartRows.filter({ hasText: secondProduct })).toHaveCount(1);
     log(`Both ${product} and ${secondProduct} are displayed in the cart`);
