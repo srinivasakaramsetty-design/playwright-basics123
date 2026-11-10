@@ -1,1 +1,89 @@
 
+7/11/2026, 5:01:33 pm - Application launch started
+7/11/2026, 5:01:35 pm - Application launched successfully
+7/11/2026, 5:01:35 pm - Add-to-cart test started
+7/11/2026, 5:01:37 pm - Samsung galaxy s6 selected
+7/11/2026, 5:01:37 pm - Product name, price, and description verified
+7/11/2026, 5:01:39 pm - Product added confirmation accepted
+7/11/2026, 5:01:42 pm - Samsung galaxy s6 verified in the cart
+7/11/2026, 5:02:41 pm - Application launch started
+7/11/2026, 5:02:45 pm - Application launched successfully
+7/11/2026, 5:02:45 pm - Add-to-cart test started for Samsung galaxy s6
+7/11/2026, 5:02:52 pm - Samsung galaxy s6 added to and verified in the cart
+7/11/2026, 5:04:35 pm - Application launch started
+7/11/2026, 5:04:37 pm - Application launched successfully
+7/11/2026, 5:04:37 pm - Add-to-cart test started for Samsung galaxy s6
+7/11/2026, 5:04:40 pm - Product name: Samsung galaxy s6
+7/11/2026, 5:04:40 pm - Product price: $360 *includes tax
+7/11/2026, 5:04:40 pm - Product description: 
+Product description
+
+The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded.
+7/11/2026, 5:04:43 pm - Samsung galaxy s6 added to and verified in the cart
+7/11/2026, 5:06:24 pm - Application launch started
+7/11/2026, 5:06:24 pm - Application launch started
+7/11/2026, 5:06:27 pm - Application launched successfully
+7/11/2026, 5:06:27 pm - Login process started
+7/11/2026, 5:06:27 pm - Application launched successfully
+7/11/2026, 5:06:27 pm - Add-to-cart test started for Samsung galaxy s6
+7/11/2026, 5:06:32 pm - Login successful
+7/11/2026, 5:06:32 pm - Contact message test started
+7/11/2026, 5:06:33 pm - Product name: Samsung galaxy s6
+7/11/2026, 5:06:33 pm - Product price: $360 *includes tax
+7/11/2026, 5:06:33 pm - Product description: 
+Product description
+
+The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded.
+7/11/2026, 5:06:33 pm - Contact menu clicked
+7/11/2026, 5:06:33 pm - Contact modal displayed successfully
+7/11/2026, 5:06:33 pm - Recipient email entered
+7/11/2026, 5:06:33 pm - Recipient name entered
+7/11/2026, 5:06:34 pm - Contact message entered
+7/11/2026, 5:06:34 pm - Alert message received: Thanks for the message!!
+7/11/2026, 5:06:35 pm - Alert accepted
+7/11/2026, 5:06:35 pm - Send message button clicked
+7/11/2026, 5:06:35 pm - Contact message verification passed
+7/11/2026, 5:06:36 pm - Samsung galaxy s6 added to and verified in the cart
+7/11/2026, 5:06:37 pm - Application launch started
+7/11/2026, 5:06:39 pm - Application launched successfully
+7/11/2026, 5:06:39 pm - Login process started
+7/11/2026, 5:06:43 pm - Login successful
+7/11/2026, 5:06:43 pm - Login test execution started
+7/11/2026, 5:06:43 pm - Expected username retrieved
+7/11/2026, 5:06:43 pm - Displayed username: Welcome srinivas@1990
+7/11/2026, 5:06:43 pm - Username verification passed
+7/11/2026, 5:20:55 pm - Application launch started
+7/11/2026, 5:20:58 pm - Application launched successfully
+7/11/2026, 5:20:58 pm - Add-to-cart test started for Samsung galaxy s6
+7/11/2026, 5:21:04 pm - Product name: Samsung galaxy s6
+7/11/2026, 5:21:04 pm - Product price: $360 *includes tax
+7/11/2026, 5:21:04 pm - Product description: 
+Product description
+
+The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded.
+7/11/2026, 5:21:07 pm - Samsung galaxy s6 added to and verified in the cart
+7/11/2026, 5:21:11 pm - Product name: Nokia lumia 1520
+7/11/2026, 5:21:11 pm - Product price: $820 *includes tax
+7/11/2026, 5:21:11 pm - Product description: 
+Product description
+
+The Nokia Lumia 1520 is powered by 2.2GHz quad-core Qualcomm Snapdragon 800 processor and it comes with 2GB of RAM.
+7/11/2026, 5:21:15 pm - Test failed: should add Samsung galaxy s6 to the cart
+7/11/2026, 5:21:15 pm - Failure screenshot captured
+7/11/2026, 5:21:50 pm - Application launch started
+7/11/2026, 5:21:52 pm - Application launched successfully
+7/11/2026, 5:21:52 pm - Add-to-cart test started for Samsung galaxy s6
+7/11/2026, 5:21:55 pm - Product name: Samsung galaxy s6
+7/11/2026, 5:21:55 pm - Product price: $360 *includes tax
+7/11/2026, 5:21:55 pm - Product description: 
+Product description
+
+The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded.
+7/11/2026, 5:22:00 pm - Samsung galaxy s6 added to and verified in the cart
+7/11/2026, 5:22:04 pm - Product name: Nokia lumia 1520
+7/11/2026, 5:22:04 pm - Product price: $820 *includes tax
+7/11/2026, 5:22:04 pm - Product description: 
+Product description
+
+The Nokia Lumia 1520 is powered by 2.2GHz quad-core Qualcomm Snapdragon 800 processor and it comes with 2GB of RAM.
+7/11/2026, 5:22:08 pm - Both Samsung galaxy s6 and Nokia lumia 1520 are displayed in the cart

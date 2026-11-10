@@ -1,3 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","20506","should login successfully","","2026-11-07","passed","2026-11-07","","login.spec.ts","",""
-"","21392","should send a contact message while logged in","","2026-11-07","passed","2026-11-07","","contact.spec.ts","",""
+"","14455","should send a contact message while logged in","","2026-11-07","passed","2026-11-07","","contact.spec.ts","",""
+"","7447","should login successfully","","2026-11-07","passed","2026-11-07","","login.spec.ts","",""
+"","15332","should add Samsung galaxy s6 to the cart","","2026-11-07","passed","2026-11-07","","addcart.spec.ts","",""
