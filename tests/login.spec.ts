@@ -9,11 +9,8 @@ test('should login successfully', async ({ loggedInPage }) => {
     const { username } = await readLoginConfig();
     log('Expected username retrieved');
 
-    const displayedUser = await loggedInPage.locator('#nameofuser').textContent();
-
-    log('Displayed username: ' + displayedUser);
-
-    expect(displayedUser).toContain(username);
+    const displayedUser = loggedInPage.locator('#nameofuser');
+    await expect(displayedUser).toContainText(username, { timeout: 25_000 });
 
     log('Username verification passed');
 });

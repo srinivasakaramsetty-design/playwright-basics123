@@ -87,3 +87,67 @@ Product description
 
 The Nokia Lumia 1520 is powered by 2.2GHz quad-core Qualcomm Snapdragon 800 processor and it comes with 2GB of RAM.
 7/11/2026, 5:22:08 pm - Both Samsung galaxy s6 and Nokia lumia 1520 are displayed in the cart
+10/11/2026, 6:08:18 pm - Application launch started
+10/11/2026, 6:08:20 pm - Application launched successfully
+10/11/2026, 6:08:20 pm - Login process started
+10/11/2026, 6:08:23 pm - Login successful
+10/11/2026, 6:08:23 pm - Login test execution started
+10/11/2026, 6:08:23 pm - Expected username retrieved
+10/11/2026, 6:08:25 pm - Username verification passed
+10/11/2026, 6:08:30 pm - Application launch started
+10/11/2026, 6:08:32 pm - Application launched successfully
+10/11/2026, 6:08:32 pm - Login process started
+10/11/2026, 6:08:33 pm - Login successful
+10/11/2026, 6:08:33 pm - Contact message test started
+10/11/2026, 6:08:35 pm - Contact menu clicked
+10/11/2026, 6:08:41 pm - Test failed: should send a contact message while logged in
+10/11/2026, 6:08:41 pm - Failure screenshot captured
+10/11/2026, 6:10:19 pm - Application launch started
+10/11/2026, 6:10:22 pm - Application launched successfully
+10/11/2026, 6:10:22 pm - Login process started
+10/11/2026, 6:10:23 pm - Login successful
+10/11/2026, 6:10:23 pm - Login test execution started
+10/11/2026, 6:10:23 pm - Expected username retrieved
+10/11/2026, 6:10:26 pm - Username verification passed
+10/11/2026, 6:11:03 pm - Application launch started
+10/11/2026, 6:11:06 pm - Application launched successfully
+10/11/2026, 6:11:06 pm - Login process started
+10/11/2026, 6:11:07 pm - Login successful
+10/11/2026, 6:11:07 pm - Contact message test started
+10/11/2026, 6:11:14 pm - Contact menu clicked
+10/11/2026, 6:11:15 pm - Contact modal displayed successfully
+10/11/2026, 6:11:15 pm - Recipient email entered
+10/11/2026, 6:11:15 pm - Recipient name entered
+10/11/2026, 6:11:15 pm - Contact message entered
+10/11/2026, 6:11:15 pm - Alert message received: Thanks for the message!!
+10/11/2026, 6:11:16 pm - Alert accepted
+10/11/2026, 6:11:17 pm - Send message button clicked
+10/11/2026, 6:11:17 pm - Contact message verification passed
+10/11/2026, 6:12:55 pm - Application launch started
+10/11/2026, 6:12:59 pm - Application launched successfully
+10/11/2026, 6:12:59 pm - Login process started
+10/11/2026, 6:13:00 pm - Login successful
+10/11/2026, 6:13:00 pm - Login test execution started
+10/11/2026, 6:13:00 pm - Expected username retrieved
+10/11/2026, 6:13:02 pm - Username verification passed
+10/11/2026, 6:13:07 pm - Application launch started
+10/11/2026, 6:13:10 pm - Application launched successfully
+10/11/2026, 6:13:10 pm - Login process started
+10/11/2026, 6:13:11 pm - Login successful
+10/11/2026, 6:13:11 pm - Contact message test started
+10/11/2026, 6:13:13 pm - Contact menu clicked
+10/11/2026, 6:13:13 pm - Contact modal displayed successfully
+10/11/2026, 6:13:13 pm - Recipient email entered
+10/11/2026, 6:13:13 pm - Recipient name entered
+10/11/2026, 6:13:13 pm - Contact message entered
+10/11/2026, 6:13:13 pm - Alert message received: Thanks for the message!!
+10/11/2026, 6:13:13 pm - Alert accepted
+10/11/2026, 6:13:14 pm - Send message button clicked
+10/11/2026, 6:13:14 pm - Contact message verification passed
+10/11/2026, 6:17:36 pm - Application launch started
+10/11/2026, 6:17:39 pm - Application launched successfully
+10/11/2026, 6:17:39 pm - Login process started
+10/11/2026, 6:17:40 pm - Login successful
+10/11/2026, 6:17:40 pm - Login test execution started
+10/11/2026, 6:17:40 pm - Expected username retrieved
+10/11/2026, 6:17:43 pm - Username verification passed

@@ -19,20 +19,5 @@ export default defineConfig({
     ['allure-playwright']
   ],
 
-  projects: [
-    {
-      name: 'login',
-      testMatch: 'login.spec.ts'
-    },
-    {
-      name: 'contact',
-      testMatch: 'contact.spec.ts',
-      dependencies: ['login']
-    },
-    {
-      name: 'add-cart',
-      testMatch: 'addcart.spec.ts',
-      dependencies: ['contact']
-    }
-  ]
+
 });

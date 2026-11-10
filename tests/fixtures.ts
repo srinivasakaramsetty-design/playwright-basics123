@@ -35,8 +35,7 @@ export const test = base.extend<Fixtures>({
 
         await loginPage.locator("//button[normalize-space()='Log in']").click();
 
-        await loginPage.waitForSelector('#nameofuser', { state: 'visible' });
-
+        
         log('Login successful');
 
         await use(loginPage);
