@@ -1,0 +1,9 @@
+30/11/2026, 11:33:57 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:34:00 am - Application launched successfully
+30/11/2026, 11:34:00 am - Entering student details
+30/11/2026, 11:34:06 am - Personal details entered
+30/11/2026, 11:34:06 am - State and city selected
+30/11/2026, 11:34:07 am - Submitting student form
+30/11/2026, 11:34:08 am - Form submitted successfully
+30/11/2026, 11:34:09 am - Submitted Student Data: {"Student Name":"Srinivas Tester","Student Email":"tester@example.com","Gender":"Male","Mobile":"9876543210","Date of Birth":"15 May,2000","Subjects":"","Hobbies":"Sports","Picture":"","Address":"Hyderabad, Telangana","State and City":"NCR Delhi"}
+30/11/2026, 11:34:09 am - All student data validations passed

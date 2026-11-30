@@ -16,7 +16,7 @@ export default defineConfig({
   reporter: [
     ['list'],
     ['html'],
-    ['allure-playwright']
+    ['allure-playwright', { resultsDir: 'allure-results' }]
   ],
 
 

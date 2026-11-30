@@ -151,3 +151,34 @@ The Nokia Lumia 1520 is powered by 2.2GHz quad-core Qualcomm Snapdragon 800 proc
 10/11/2026, 6:17:40 pm - Login test execution started
 10/11/2026, 6:17:40 pm - Expected username retrieved
 10/11/2026, 6:17:43 pm - Username verification passed
+30/11/2026, 11:12:43 am - DemoQA application launch started
+30/11/2026, 11:12:47 am - DemoQA application launched successfully
+30/11/2026, 11:15:54 am - DemoQA application launch started
+30/11/2026, 11:16:00 am - DemoQA application launched successfully
+30/11/2026, 11:21:15 am - DemoQA application launch started
+30/11/2026, 11:21:18 am - DemoQA application launched successfully
+30/11/2026, 11:21:29 am - DemoQA application launch started
+30/11/2026, 11:21:32 am - DemoQA application launched successfully
+30/11/2026, 11:26:36 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:26:39 am - Application launched successfully
+30/11/2026, 11:26:50 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:26:54 am - Application launched successfully
+30/11/2026, 11:29:29 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:29:32 am - Application launched successfully
+30/11/2026, 11:29:42 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:29:44 am - Application launched successfully
+30/11/2026, 11:30:51 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:30:54 am - Application launched successfully
+30/11/2026, 11:31:03 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:31:06 am - Application launched successfully
+30/11/2026, 11:33:57 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:34:00 am - Application launched successfully
+30/11/2026, 11:34:00 am - Entering student details
+30/11/2026, 11:34:06 am - Personal details entered
+30/11/2026, 11:34:06 am - State and city selected
+30/11/2026, 11:34:07 am - Submitting student form
+30/11/2026, 11:34:08 am - Form submitted successfully
+30/11/2026, 11:34:09 am - Submitted Student Data: {"Student Name":"Srinivas Tester","Student Email":"tester@example.com","Gender":"Male","Mobile":"9876543210","Date of Birth":"15 May,2000","Subjects":"","Hobbies":"Sports","Picture":"","Address":"Hyderabad, Telangana","State and City":"NCR Delhi"}
+30/11/2026, 11:34:09 am - All student data validations passed
+30/11/2026, 11:34:11 am - Application launch started: https://demoqa.com/automation-practice-form
+30/11/2026, 11:34:14 am - Application launched successfully

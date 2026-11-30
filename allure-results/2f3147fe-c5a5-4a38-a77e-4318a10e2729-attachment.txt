@@ -1,5 +1,0 @@
-10/11/2026, 5:57:04 pm - Application launch started
-10/11/2026, 5:57:07 pm - Application launched successfully
-10/11/2026, 5:57:07 pm - Login process started
-10/11/2026, 5:57:34 pm - Test failed: should login successfully
-10/11/2026, 5:57:34 pm - Failure screenshot captured
